@@ -102,7 +102,7 @@ jobs:
             -
                 name: 📤 Upload to Code Scanning
                 if: hashFiles('docker/Dockerfile') != '' && github.event_name != 'pull_request'
-                uses: github/codeql-action/upload-sarif@v4.39.1
+                uses: github/codeql-action/upload-sarif@v4.39.5
                 with:
                     sarif_file: trivy-results.sarif
                     category: container-image
