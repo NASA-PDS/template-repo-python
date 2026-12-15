@@ -1,12 +1,11 @@
 # Changelog
 
-## [«unknown»](https://github.com/NASA-PDS/template-repo-python/tree/«unknown») (2026-02-11)
+## [«unknown»](https://github.com/NASA-PDS/template-repo-python/tree/«unknown») (2026-12-15)
 
 [Full Changelog](https://github.com/NASA-PDS/template-repo-python/compare/v1.0.0...«unknown»)
 
 **Requirements:**
 
-- As a developer, I want to perform continuous integration tests on branches [\#56](https://github.com/NASA-PDS/template-repo-python/issues/56)
 - As a developer I want to baseline on acceptable Python versions [\#28](https://github.com/NASA-PDS/template-repo-python/issues/28)
 - As a developer, I want to know how to generate the Sphinx documentation [\#7](https://github.com/NASA-PDS/template-repo-python/issues/7)
 
@@ -30,6 +29,7 @@
 
 **Other closed issues:**
 
+- Standardize secrets detection to use script-based approach [\#145](https://github.com/NASA-PDS/template-repo-python/issues/145)
 - Python 3.9 EOL replacement [\#105](https://github.com/NASA-PDS/template-repo-python/issues/105)
 - Add git-secrets pre-commit to python template repo [\#65](https://github.com/NASA-PDS/template-repo-python/issues/65)
 - Remove Versioneer [\#50](https://github.com/NASA-PDS/template-repo-python/issues/50)
