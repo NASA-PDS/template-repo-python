@@ -10,6 +10,12 @@ updates:
     schedule:
       interval: "weekly"
 
+  # Keeps the hash-locked detect-secrets requirements used by the secrets-detection workflow current.
+  - package-ecosystem: "pip"
+    directory: "/scripts"
+    schedule:
+      interval: "weekly"
+
   - package-ecosystem: "github-actions" # See documentation for possible values
     directory: "/" # Location of package manifests
     schedule:
